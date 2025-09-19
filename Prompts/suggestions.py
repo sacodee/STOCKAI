@@ -8,6 +8,7 @@ Analyze the stock {stock_symbol} for the last {duration} and provide a detailed 
 - Buy/Hold/Sell recommendation
 """
 
+
 TECHNICAL_ANALYSIS_PROMPT = """
 Provide technical analysis for {stock_symbol} focusing on:
 - Moving averages

@@ -68,6 +68,7 @@ def gemini_call(prompt, model, max_retries=3, retry_delay=2):
             retry_delay *= 2  # Exponential backoff
 
 
+
 def perplexity_call(prompt, api_key, model=PERPLEXITY_MODEL, max_retries=3, retry_delay=2):
     """Make API call to Perplexity with retry logic"""
     headers = {
