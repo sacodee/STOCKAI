@@ -1,0 +1,5 @@
+google-cloud
+google-generativeai
+python-dotenv
+requests
+python-dotenv
